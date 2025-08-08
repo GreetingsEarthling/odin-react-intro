@@ -1,0 +1,32 @@
+.food-header {
+    color: #5bbcd9;
+    border: 2px solid #729c7f;
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.food-images {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.food-images {
+    img {
+        width: 30%;
+        border-radius: 8px;
+        object-fit: cover;
+    }
+}
+
+.food-p {
+    background-color: #729c7f;
+    color: #1a3a44;
+    font-size: 14px;
+    padding: 10px;
+    border-radius: 4px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
